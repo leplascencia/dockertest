@@ -1,0 +1,167 @@
+[
+  {
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/appletv-wide-transparent.png",
+    "hideTitle": true,
+    "id": "ED65A61E-6245-4453-9E66-C5AB7F0F8A8B",
+    "layout": "Wide",
+    "name": "Apple TV+",
+    "dataSources": [
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "movie::atp",
+          "type": "movie"
+        }
+      },
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "series::atp",
+          "type": "series"
+        }
+      }
+    ],
+    "dataSource": {
+      "kind": "addonCatalog",
+      "payload": {
+        "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+        "catalogId": "movie::atp",
+        "type": "movie"
+      }
+    }
+  },
+  {
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/disney-wide-transparent.png",
+    "hideTitle": true,
+    "id": "952B899C-8E59-4E31-8CB1-6D17375B1E93",
+    "layout": "Wide",
+    "name": "Disney+",
+    "dataSources": [
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "movie::dnp",
+          "type": "movie"
+        }
+      },
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "series::dnp",
+          "type": "series"
+        }
+      }
+    ],
+    "dataSource": {
+      "kind": "addonCatalog",
+      "payload": {
+        "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+        "catalogId": "movie::dnp",
+        "type": "movie"
+      }
+    }
+  },
+  {
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/hbomax-wide-transparent.png",
+    "hideTitle": true,
+    "id": "AA9421CE-41D2-4D14-8FC0-52E4395230CC",
+    "layout": "Wide",
+    "name": "HBO Max",
+    "dataSources": [
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "movie::hbm",
+          "type": "movie"
+        }
+      },
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "series::hbm",
+          "type": "series"
+        }
+      }
+    ],
+    "dataSource": {
+      "kind": "addonCatalog",
+      "payload": {
+        "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+        "catalogId": "movie::hbm",
+        "type": "movie"
+      }
+    }
+  },
+  {
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/netflix-wide-transparent.png",
+    "hideTitle": true,
+    "id": "88445683-7B0C-4C90-93F1-0E1E3DBC235A",
+    "layout": "Wide",
+    "name": "Netflix",
+    "dataSources": [
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "movie::nfx",
+          "type": "movie"
+        }
+      },
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "series::nfx",
+          "type": "series"
+        }
+      }
+    ],
+    "dataSource": {
+      "kind": "addonCatalog",
+      "payload": {
+        "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+        "catalogId": "movie::nfx",
+        "type": "movie"
+      }
+    }
+  },
+  {
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/primevideo-wide-transparent.png",
+    "hideTitle": true,
+    "id": "33C89DF4-1584-4DAF-9BA8-907CA494B7DF",
+    "layout": "Wide",
+    "name": "Prime Video",
+    "dataSources": [
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "movie::amp",
+          "type": "movie"
+        }
+      },
+      {
+        "kind": "addonCatalog",
+        "payload": {
+          "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+          "catalogId": "series::amp",
+          "type": "series"
+        }
+      }
+    ],
+    "dataSource": {
+      "kind": "addonCatalog",
+      "payload": {
+        "addonId": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+        "catalogId": "movie::amp",
+        "type": "movie"
+      }
+    }
+  }
+]
