@@ -1,9 +1,9 @@
 [
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/appletv-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/appletv-square.png",
     "hideTitle": true,
     "id": "ED65A61E-6245-4453-9E66-C5AB7F0F8A8B",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Apple TV+",
     "dataSources": [
       {
@@ -33,10 +33,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/crunchyroll-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/crunchyroll-square.png",
     "hideTitle": true,
     "id": "5C132DAB-E8FA-4291-AE2D-CC05F7E71DF5",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Crunchyroll",
     "dataSources": [
       {
@@ -66,10 +66,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/discoveryplus-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/discoveryplus-square.png",
     "hideTitle": true,
     "id": "581435A1-5C6D-45B0-B215-993267FA16C0",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Discovery+",
     "dataSources": [
       {
@@ -91,10 +91,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/disney-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/disney-square.png",
     "hideTitle": true,
     "id": "952B899C-8E59-4E31-8CB1-6D17375B1E93",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Disney+",
     "dataSources": [
       {
@@ -124,10 +124,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/hbomax-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/hbomax-square.png",
     "hideTitle": true,
     "id": "AA9421CE-41D2-4D14-8FC0-52E4395230CC",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "HBO Max",
     "dataSources": [
       {
@@ -157,10 +157,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/hulu-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/hulu-square.png",
     "hideTitle": true,
     "id": "87084D42-DB0D-4C8B-8706-95E6374B486B",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Hulu",
     "dataSources": [
       {
@@ -190,10 +190,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/netflix-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/netflix-square.png",
     "hideTitle": true,
     "id": "88445683-7B0C-4C90-93F1-0E1E3DBC235A",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Netflix",
     "dataSources": [
       {
@@ -223,10 +223,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/paramount-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/paramount-square.png",
     "hideTitle": true,
     "id": "0A260254-63E2-4A08-A24C-83FDEBD696BA",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Paramount+",
     "dataSources": [
       {
@@ -256,10 +256,10 @@
     }
   },
   {
-    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/wide/rdnoni/transparent/primevideo-wide-transparent.png",
+    "backgroundImageURL": "https://raw.githubusercontent.com/itsrenoria/fusion-starter-kit/refs/heads/main/resources/widgets/streaming/square/orangebyte/original/primevideo-square.png",
     "hideTitle": true,
     "id": "33C89DF4-1584-4DAF-9BA8-907CA494B7DF",
-    "layout": "Wide",
+    "layout": "Square",
     "name": "Prime Video",
     "dataSources": [
       {
